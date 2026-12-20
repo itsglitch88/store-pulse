@@ -640,3 +640,57 @@ td:last-child {
         height: 48px;
     }
 }
+.menu-toggle,
+.menu-backdrop {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-left: 64px; /* أو padding-right للـ RTL */
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        top: 14px;
+        right: 14px; /* أو left: 14px حسب راحة يدك */
+        width: 42px;
+        height: 42px;
+        border: none;
+        border-radius: 8px;
+        background-color: rgba(183, 186, 0, 0.92);
+        color: rgb(29, 34, 35);
+        font-size: 18px;
+        cursor: pointer;
+        z-index: 1200;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .menu,
+    .menu:hover {
+        position: fixed;
+        top: 0;
+        left: 0; /* أو right: 0 للـ RTL */
+        height: 100dvh;
+        width: 64px;
+        z-index: 1100;
+        box-shadow: none;
+    }
+
+    .menu.is-open,
+    .menu.is-open:hover {
+        width: 240px;
+        box-shadow: 4px 0 24px rgba(0, 0, 0, 0.5);
+    }
+
+    .menu-backdrop.is-open {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.45);
+        z-index: 1050;
+    }
+}

@@ -1,212 +1,213 @@
 <!DOCTYPE html>
 <html>
-    <head>
-<meta charset="UTF-8">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
-    <body>
-        <div class="menu">
-            <ul>
-                <li class="profile">
-                    <div class="img-box">
-                        <img src="profile.jpg" alt="picture" >
-                    </div>
-                    <h2>Reze / レゼ</h2>
-                </li>
-                <li>
-                    <a href="#dash" class="active"><i class="fas fa-home"></i>
+<body>
+    <button type="button" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+    </button>
+    <div class="menu-backdrop" aria-hidden="true"></div>
+
+    <div class="menu">
+        <ul>
+            <li class="profile">
+                <div class="img-box">
+                    <img src="profile.jpg" alt="picture">
+                </div>
+                <h2>Reze / レゼ</h2>
+            </li>
+            <li>
+                <a href="#dash" class="active"><i class="fas fa-home"></i>
                     <p>Dashboard</p>
-                    </a>
-                </li>
-               
-                <li>
-                    <a href="#pro"><i class="fas fa-table"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#pro"><i class="fas fa-table"></i>
                     <p>Products</p>
-                    </a>
-                </li>
-                <li>
-                    <a href="#client"><i class="fas fa-user-group"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#client"><i class="fas fa-user-group"></i>
                     <p>Clients</p>
-                    </a>
-                </li>
-                <li>
-                    <a href="#chart"><i class="fas fa-chart-pie"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#chart"><i class="fas fa-chart-pie"></i>
                     <p>Charts</p>
-                    </a>
-                </li>
-                <li>
-                    <a href="#posts"><i class="fas fa-pen"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#posts"><i class="fas fa-pen"></i>
                     <p>Posts</p>
-                    </a>
-                </li>
-                <li>
-                    <a href="#favorite"><i class="fas fa-star"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#favorite"><i class="fas fa-star"></i>
                     <p>Favorite</p>
-                    </a>
-                </li>
-                <li>
-                    <a href="#settings"><i class="fas fa-cog"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#settings"><i class="fas fa-cog"></i>
                     <p>Settings</p>
-                    </a>
-                </li>
-                <li class="log-out">
-                    <a href=""><i class="fas fa-sign-out"></i>
+                </a>
+            </li>
+            <li class="log-out">
+                <a href=""><i class="fas fa-sign-out"></i>
                     <p>Log out</p>
-                    </a>
-                </li>
-            </ul>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <div class="title-info" id="dash">
+            <p>Dashboard</p>
+            <i class="fas fa-chart-bar"></i>
         </div>
-<div class="content">
-            <div class="title-info" id="dash">
-                <p >Dashboard</p>
-                <i class="fas fa-chart-bar"></i>
-            </div>
-            <div class="data-info">
-                <div class="box">
-                    <i class="fas fa-user"></i>
-                    <div class="data">
-                        <p>User</p>
-                        <span>8</span>
-                    </div>
-                </div>
-                <div class="box">
-                    <i class="fas fa-pen"></i>
-                    <div class="data">
-                        <p>Posts</p>
-                        <span>4</span>
-                    </div>
-                </div>
-                <div class="box">
-                    <i class="fas fa-table"></i>
-                    <div class="data">
-                        <p>Products</p>
-                        <span>10</span>
-                    </div>
-                </div>
-                <div class="box">
-                    <i class="fas fa-dollar"></i>
-                    <div class="data">
-                        <p>Revenue</p>
-                        <span>$160</span>
-                    </div>
-                </div>
-
-            </div>
-            
-            <div class="title-info" id="pro">
-                <p>Products</p>
-                <i class="fas fa-table"></i>
-            </div>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Products</th>
-                        <th>Prices</th>
-                        <th>Count</th>
-                    </tr>
-                    
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Screen</td>
-                        <td><span class="price">600$</span></td>
-                        <td><span class="count">4</span></td>
-                    </tr>
-                    <tr>
-                        <td>CPU</td>
-                        <td><span class="price">350$</span></td>
-                        <td><span class="count">10</span></td>
-                    </tr>
-                    <tr>
-                        <td>Case</td>
-                        <td><span class="price">80$</span></td>
-                        <td><span class="count">30</span></td>
-                    </tr>
-                    <tr>
-                        <td>KeyBoard</td>
-                        <td><span class="price">50$</span></td>
-                        <td><span class="count">40</span></td>
-                    </tr>
-                    <tr>
-                        <td>Mouse</td>
-                        <td><span class="price">30$</span></td>
-                        <td><span class="count">50</span></td>
-                    </tr>
-                </tbody>
-            </table>
-            <div class="title-info" id="client">
-                <p>Clients</p>
+        <div class="data-info">
+            <div class="box">
                 <i class="fas fa-user"></i>
-            </div>
-            <div class="contener-u">
-                <div class="client-c">
-                    <div class="c-photo"><img src="mr-meow.jpg" alt="client photo"></div>
-                    <div class="c-info">
-                        <h2>Mr.meow</h2>
-                        <p>12 Orders</p>
-                    </div>
-
-                </div>
-                <div class="client-c">
-                    <div class="c-photo"><img src="lord-meow.jpg" alt="client photo"></div>
-                    <div class="c-info">
-                        <h2>Lord-Meow</h2>
-                        <p>5 Orders</p>
-                    </div>
-
-                </div>
-                <div class="client-c">
-                    <div class="c-photo"><img src="camera-meow.jpg" alt="client photo"></div>
-                    <div class="c-info">
-                        <h2>Camera-Meow</h2>
-                        <p>20 Orders</p>
-                    </div>
-
-                </div>
-                <div class="client-c">
-                    <div class="c-photo"><img src="ms-reze.jpg" alt="client photo"></div>
-                    <div class="c-info">
-                        <h2>Ms.Reze</h2>
-                        <p>8 Orders</p>
-                    </div>
-
+                <div class="data">
+                    <p>User</p>
+                    <span>8</span>
                 </div>
             </div>
-            <div class="title-info" id="charts">
-                <p>Charts</p>
-                <i class="fas fa-chart-pie"></i>
-            </div>
-            <div class="contener-chart">
-                <div class="chart-c">
-                    <h3>Monthly Revenues</h3>
-                   <div class="css-bars">
-                     <div class="css-bar-item">
-                         <div class="css-bar" style="--val: 40%;"></div>
-                         <span>Jan</span>
-                     </div>
-                     <div class="css-bar-item">
-                         <div class="css-bar" style="--val: 70%;"></div>
-                         <span>Feb</span>
-                     </div>
-                     <div class="css-bar-item">
-                         <div class="css-bar" style="--val: 55%;"></div>
-                         <span>Mar</span>
-                     </div>
-                     <div class="css-bar-item">
-                         <div class="css-bar" style="--val: 90%;"></div>
-                         <span>Apr</span>
-                      </div>
-                      <div class="css-bar-item">
-                         <div class="css-bar" style="--val: 65%;"></div>
-                         <span>May</span>
-                      </div>
-                   </div>
+            <div class="box">
+                <i class="fas fa-pen"></i>
+                <div class="data">
+                    <p>Posts</p>
+                    <span>4</span>
                 </div>
-                 <div class="chart-c">
-                 <h3>Products Distribution</h3>
-                 <div class="donut-wrap">
+            </div>
+            <div class="box">
+                <i class="fas fa-table"></i>
+                <div class="data">
+                    <p>Products</p>
+                    <span>10</span>
+                </div>
+            </div>
+            <div class="box">
+                <i class="fas fa-dollar"></i>
+                <div class="data">
+                    <p>Revenue</p>
+                    <span>$160</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="title-info" id="pro">
+            <p>Products</p>
+            <i class="fas fa-table"></i>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Products</th>
+                    <th>Prices</th>
+                    <th>Count</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Screen</td>
+                    <td><span class="price">600$</span></td>
+                    <td><span class="count">4</span></td>
+                </tr>
+                <tr>
+                    <td>CPU</td>
+                    <td><span class="price">350$</span></td>
+                    <td><span class="count">10</span></td>
+                </tr>
+                <tr>
+                    <td>Case</td>
+                    <td><span class="price">80$</span></td>
+                    <td><span class="count">30</span></td>
+                </tr>
+                <tr>
+                    <td>KeyBoard</td>
+                    <td><span class="price">50$</span></td>
+                    <td><span class="count">40</span></td>
+                </tr>
+                <tr>
+                    <td>Mouse</td>
+                    <td><span class="price">30$</span></td>
+                    <td><span class="count">50</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="title-info" id="client">
+            <p>Clients</p>
+            <i class="fas fa-user"></i>
+        </div>
+        <div class="contener-u">
+            <div class="client-c">
+                <div class="c-photo"><img src="mr-meow.jpg" alt="client photo"></div>
+                <div class="c-info">
+                    <h2>Mr.meow</h2>
+                    <p>12 Orders</p>
+                </div>
+            </div>
+            <div class="client-c">
+                <div class="c-photo"><img src="lord-meow.jpg" alt="client photo"></div>
+                <div class="c-info">
+                    <h2>Lord-Meow</h2>
+                    <p>5 Orders</p>
+                </div>
+            </div>
+            <div class="client-c">
+                <div class="c-photo"><img src="camera-meow.jpg" alt="client photo"></div>
+                <div class="c-info">
+                    <h2>Camera-Meow</h2>
+                    <p>20 Orders</p>
+                </div>
+            </div>
+            <div class="client-c">
+                <div class="c-photo"><img src="ms-reze.jpg" alt="client photo"></div>
+                <div class="c-info">
+                    <h2>Ms.Reze</h2>
+                    <p>8 Orders</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="title-info" id="charts">
+            <p>Charts</p>
+            <i class="fas fa-chart-pie"></i>
+        </div>
+        <div class="contener-chart">
+            <div class="chart-c">
+                <h3>Monthly Revenues</h3>
+                <div class="css-bars">
+                    <div class="css-bar-item">
+                        <div class="css-bar" style="--val: 40%;"></div>
+                        <span>Jan</span>
+                    </div>
+                    <div class="css-bar-item">
+                        <div class="css-bar" style="--val: 70%;"></div>
+                        <span>Feb</span>
+                    </div>
+                    <div class="css-bar-item">
+                        <div class="css-bar" style="--val: 55%;"></div>
+                        <span>Mar</span>
+                    </div>
+                    <div class="css-bar-item">
+                        <div class="css-bar" style="--val: 90%;"></div>
+                        <span>Apr</span>
+                    </div>
+                    <div class="css-bar-item">
+                        <div class="css-bar" style="--val: 65%;"></div>
+                        <span>May</span>
+                    </div>
+                </div>
+            </div>
+            <div class="chart-c">
+                <h3>Products Distribution</h3>
+                <div class="donut-wrap">
                     <div class="donut-chart"></div>
                     <ul class="donut-legend">
                         <li><i style="--c: rgba(183, 186, 0, 0.852);"></i>Screen</li>
@@ -214,175 +215,166 @@
                         <li><i style="--c: rgb(174, 166, 10);"></i>Case</li>
                         <li><i style="--c: rgb(108, 108, 117);"></i>KeyBoard &amp; Mouse</li>
                     </ul>
-                 </div>
+                </div>
             </div>
-            </div>
+        </div>
 
-
-            <div class="title-info" id="posts">
+        <div class="title-info" id="posts">
             <p>Posts</p>
             <i class="fas fa-pen"></i>
-            </div>
-            <div class="contener-posts">
-                <div class="post-c">
-                    <h3>New Screen Stock Available!</h3>
-                    <p>We just added 4K gaming screens to our inventory at the best price.</p>
-                    <div class="post-meta">
-                        <span><i class="far fa-calendar"></i> 20 Dec 2026</span>
-                        <span><i class="far fa-heart"></i> 24 Likes</span>
-                    </div>
-                </div>
-                <div class="post-c">
-                    <h3>End of Year Discount</h3>
-                    <p>Get 15% off on all mechanical keyboards and wireless mice this week.</p>
-                    <div class="post-meta">
-                        <span><i class="far fa-calendar"></i> 18 Dec 2026</span>
-                        <span><i class="far fa-heart"></i> 41 Likes</span>
-                    </div>
-                </div>
-
-                <div class="post-c">
-                    <h3>Fast Shipping Update</h3>
-                    <p>All hardware orders inside Baghdad are now delivered within 24 hours.</p>
-                    <div class="post-meta">
-                        <span><i class="far fa-calendar"></i> 15 Dec 2026</span>
-                        <span><i class="far fa-heart"></i> 19 Likes</span>
-                    </div>
-                </div>
-
-                <div class="post-c">
-                    <h3>New CPU Arrivals</h3>
-                    <p>Check out the latest processor lineup now available in our store.</p>
-                    <div class="post-meta">
-                        <span><i class="far fa-calendar"></i> 12 Dec 2026</span>
-                        <span><i class="far fa-heart"></i> 33 Likes</span>
-                    </div>
+        </div>
+        <div class="contener-posts">
+            <div class="post-c">
+                <h3>New Screen Stock Available!</h3>
+                <p>We just added 4K gaming screens to our inventory at the best price.</p>
+                <div class="post-meta">
+                    <span><i class="far fa-calendar"></i> 20 Dec 2026</span>
+                    <span><i class="far fa-heart"></i> 24 Likes</span>
                 </div>
             </div>
-
-            <div class="title-info" id="favorite">
-                <p>Favorite</p>
-                <i class="fas fa-star"></i>
+            <div class="post-c">
+                <h3>End of Year Discount</h3>
+                <p>Get 15% off on all mechanical keyboards and wireless mice this week.</p>
+                <div class="post-meta">
+                    <span><i class="far fa-calendar"></i> 18 Dec 2026</span>
+                    <span><i class="far fa-heart"></i> 41 Likes</span>
+                </div>
             </div>
-            <div class="contener-fav">
-                <div class="fav-c">
+            <div class="post-c">
+                <h3>Fast Shipping Update</h3>
+                <p>All hardware orders inside Baghdad are now delivered within 24 hours.</p>
+                <div class="post-meta">
+                    <span><i class="far fa-calendar"></i> 15 Dec 2026</span>
+                    <span><i class="far fa-heart"></i> 19 Likes</span>
+                </div>
+            </div>
+            <div class="post-c">
+                <h3>New CPU Arrivals</h3>
+                <p>Check out the latest processor lineup now available in our store.</p>
+                <div class="post-meta">
+                    <span><i class="far fa-calendar"></i> 12 Dec 2026</span>
+                    <span><i class="far fa-heart"></i> 33 Likes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="title-info" id="favorite">
+            <p>Favorite</p>
+            <i class="fas fa-star"></i>
+        </div>
+        <div class="contener-fav">
+            <div class="fav-c">
                 <i class="fas fa-star fav-icon"></i>
                 <h3>Screen</h3>
                 <span class="price">600$</span>
-                </div>
-
-                <div class="fav-c">
+            </div>
+            <div class="fav-c">
                 <i class="fas fa-star fav-icon"></i>
                 <h3>CPU</h3>
                 <span class="price">350$</span>
-                </div>
-
-                <div class="fav-c">
+            </div>
+            <div class="fav-c">
                 <i class="fas fa-star fav-icon"></i>
                 <h3>KeyBoard</h3>
                 <span class="price">50$</span>
-                </div>
             </div>
-            <div class="title-info" id="settings">
+        </div>
+
+        <div class="title-info" id="settings">
             <p>Settings</p>
             <i class="fas fa-cog"></i>
-            </div>
-
+        </div>
         <div class="contener-settings">
             <form class="settings-form">
-            <div class="input-group">
-            <label for="username">Username</label>
-            <input id="username" type="text" value="Reze / レゼ">
-            </div>
-
-            <div class="input-group">
-            <label for="email">Email</label>
-            <input id="email" type="email" value="reze@example.com">
-            </div>
-
-            <div class="input-group">
-            <label for="password">New Password</label>
-            <input id="password" type="password" placeholder="Enter new password">
-            </div>
-
-            <div class="input-group">
-            <label for="theme-accent">Accent Color</label>
-            <input id="theme-accent" type="text" value="Olive Yellow">
-            </div>
-
-            <button type="submit" class="save-btn">Save Changes</button>
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input id="username" type="text" value="Reze / レゼ">
+                </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" value="reze@example.com">
+                </div>
+                <div class="input-group">
+                    <label for="password">New Password</label>
+                    <input id="password" type="password" placeholder="Enter new password">
+                </div>
+                <div class="input-group">
+                    <label for="theme-accent">Accent Color</label>
+                    <input id="theme-accent" type="text" value="Olive Yellow">
+                </div>
+                <button type="submit" class="save-btn">Save Changes</button>
             </form>
         </div>
-            
-           
+    </div>
 
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const menu = document.querySelector(".menu");
+        const toggleBtn = document.querySelector(".menu-toggle");
+        const backdrop = document.querySelector(".menu-backdrop");
+        const navLinks = document.querySelectorAll(".menu ul li:not(.profile):not(.log-out) a");
+        const settingsForm = document.querySelector(".settings-form");
+        const usernameInput = document.querySelector("#username");
+        const profileName = document.querySelector(".profile h2");
 
+        if (!menu || !toggleBtn) return;
 
+        const isMobile = () => window.innerWidth <= 768;
 
+        const setMenuState = (open) => {
+            menu.classList.toggle("is-open", open);
+            backdrop?.classList.toggle("is-open", open);
+            toggleBtn.setAttribute("aria-expanded", String(open));
+            toggleBtn.innerHTML = open
+                ? '<i class="fas fa-times"></i>'
+                : '<i class="fas fa-bars"></i>';
+            if (!open && document.activeElement instanceof HTMLElement) {
+                document.activeElement.blur();
+            }
+        };
 
+        toggleBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const isOpen = menu.classList.contains("is-open");
+            setMenuState(!isOpen);
+        });
 
-</div>
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-    const menu = document.querySelector(".menu");
-    const profile = document.querySelector(".profile");
-    const navLinks = document.querySelectorAll(".menu ul li:not(.profile):not(.log-out) a");
-    const settingsForm = document.querySelector(".settings-form");
-    const usernameInput = document.querySelector("#username");
-    const profileName = document.querySelector(".profile h2");
+        backdrop?.addEventListener("click", () => setMenuState(false));
 
-    const isMobile = () => window.matchMedia("(max-width: 768px)").matches;
-    const closeMenu = () => menu?.classList.remove("is-open");
+        navLinks.forEach((link) => {
+            link.addEventListener("click", (e) => {
+                const href = link.getAttribute("href");
+                if (href && href.startsWith("#") && href.length > 1) {
+                    const targetId = href === "#chart" ? "#charts" : href;
+                    const targetEl = document.querySelector(targetId);
 
-    // فتح/إغلاق القائمة في الجوال عند الضغط على البروفايل
-    profile?.addEventListener("click", (e) => {
-        if (!isMobile()) return;
-        e.preventDefault();
-        menu?.classList.toggle("is-open");
-    });
+                    if (targetEl) {
+                        e.preventDefault();
+                        targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }
 
-    // تفعيل الرابط المختار + تمرير سلس + إغلاق القائمة في الجوال
-    navLinks.forEach((link) => {
-        link.addEventListener("click", (e) => {
-            const href = link.getAttribute("href");
-
-            if (href && href.startsWith("#") && href.length > 1) {
-                const targetId = href === "#chart" ? "#charts" : href;
-                const targetEl = document.querySelector(targetId);
-
-                if (targetEl) {
-                    e.preventDefault();
-                    targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+                    navLinks.forEach((l) => l.classList.remove("active"));
+                    link.classList.add("active");
                 }
 
-                navLinks.forEach((l) => l.classList.remove("active"));
-                link.classList.add("active");
-            }
+                if (isMobile()) {
+                    setMenuState(false);
+                }
+            });
+        });
 
-            if (isMobile()) closeMenu();
+        window.addEventListener("resize", () => {
+            if (!isMobile()) setMenuState(false);
+        });
+
+        settingsForm?.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const newName = usernameInput?.value.trim();
+            if (newName && profileName) {
+                profileName.textContent = newName;
+            }
         });
     });
-
-    // إغلاق القائمة عند الضغط خارجها في الجوال
-    document.addEventListener("click", (e) => {
-        if (!isMobile() || !menu) return;
-        if (!menu.contains(e.target)) closeMenu();
-    });
-
-    // إغلاقها إذا تغير حجم الشاشة إلى الحاسوب/الآيباد
-    window.addEventListener("resize", () => {
-        if (!isMobile()) closeMenu();
-    });
-
-    // تحديث اسم المستخدم في القائمة عند حفظ نموذج الإعدادات
-    settingsForm?.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const newName = usernameInput?.value.trim();
-        if (newName && profileName) {
-            profileName.textContent = newName;
-        }
-    });
-});
-</script>
-    </body>
+    </script>
+</body>
 </html>
