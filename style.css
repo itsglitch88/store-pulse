@@ -8,18 +8,23 @@ box-sizing: border-box;
 body{
     background-color: rgb(64, 65, 72);
     display:flex;
+    min-height: 100vh;
+    align-items: stretch;
 }
 
 .menu {
     background-color: rgb(108, 108, 117);
     width: 73px;
-    height: 100vh;
     position: sticky;
     top: 0;
     flex-shrink: 0;
     padding: 10px 8px;
     overflow: hidden;
     transition: .5s;
+    align-self: stretch;
+    min-height: 100vh;
+    height: auto;
+  
 }
 .menu:hover{
       width:260px ;
@@ -28,6 +33,7 @@ ul{
     position: relative;
     list-style: none;
     height: 95%;
+
 }
 ul li {
     margin-bottom: 6px;
@@ -106,17 +112,18 @@ padding-top: 10px;
  margin: 10px 0;  
 }
 .data-info {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
-    overflow-x: auto;
-    padding-bottom: 4px;
+    overflow-x: visible;
+    padding-bottom: 0;
 }
 
 .data-info .box {
-    flex: 1 1 0;
-    min-width: 150px;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 115px;
 }
 .data-info .box{
  background-color: rgb(29, 34, 35);
