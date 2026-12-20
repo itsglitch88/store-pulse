@@ -585,6 +585,18 @@ td:last-child {
         padding: 10px 14px;
         min-width: 110px;
     }
+    
+    .menu:hover {
+        width: 64px;
+        box-shadow: none;
+    }
+
+    .menu.is-open,
+    .menu.is-open:hover {
+        width: 220px;
+        box-shadow: 4px 0 24px rgba(0, 0, 0, 0.45);
+    }
+
 }
 
 @media (max-width: 480px) {

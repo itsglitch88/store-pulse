@@ -322,5 +322,67 @@
 
 
 </div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const menu = document.querySelector(".menu");
+    const profile = document.querySelector(".profile");
+    const navLinks = document.querySelectorAll(".menu ul li:not(.profile):not(.log-out) a");
+    const settingsForm = document.querySelector(".settings-form");
+    const usernameInput = document.querySelector("#username");
+    const profileName = document.querySelector(".profile h2");
+
+    const isMobile = () => window.matchMedia("(max-width: 768px)").matches;
+    const closeMenu = () => menu?.classList.remove("is-open");
+
+    // فتح/إغلاق القائمة في الجوال عند الضغط على البروفايل
+    profile?.addEventListener("click", (e) => {
+        if (!isMobile()) return;
+        e.preventDefault();
+        menu?.classList.toggle("is-open");
+    });
+
+    // تفعيل الرابط المختار + تمرير سلس + إغلاق القائمة في الجوال
+    navLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+            const href = link.getAttribute("href");
+
+            if (href && href.startsWith("#") && href.length > 1) {
+                const targetId = href === "#chart" ? "#charts" : href;
+                const targetEl = document.querySelector(targetId);
+
+                if (targetEl) {
+                    e.preventDefault();
+                    targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+                }
+
+                navLinks.forEach((l) => l.classList.remove("active"));
+                link.classList.add("active");
+            }
+
+            if (isMobile()) closeMenu();
+        });
+    });
+
+    // إغلاق القائمة عند الضغط خارجها في الجوال
+    document.addEventListener("click", (e) => {
+        if (!isMobile() || !menu) return;
+        if (!menu.contains(e.target)) closeMenu();
+    });
+
+    // إغلاقها إذا تغير حجم الشاشة إلى الحاسوب/الآيباد
+    window.addEventListener("resize", () => {
+        if (!isMobile()) closeMenu();
+    });
+
+    // تحديث اسم المستخدم في القائمة عند حفظ نموذج الإعدادات
+    settingsForm?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const newName = usernameInput?.value.trim();
+        if (newName && profileName) {
+            profileName.textContent = newName;
+        }
+    });
+});
+</script>
     </body>
 </html>
