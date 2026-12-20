@@ -105,12 +105,18 @@ padding-top: 10px;
  border-radius: 8px; 
  margin: 10px 0;  
 }
-.data-info{
+.data-info {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap:10px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
+.data-info .box {
+    flex: 1 1 0;
+    min-width: 150px;
 }
 .data-info .box{
  background-color: rgb(29, 34, 35);
