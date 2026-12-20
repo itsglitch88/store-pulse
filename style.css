@@ -519,22 +519,24 @@ td:last-child {
 
 /* شاشات الجوال والتابلت الصغير */
 @media (max-width: 768px) {
-    body {
-        padding-left: 64px; /* اجعليها padding-right إذا كان اتجاه الصفحة RTL */
+   body {
+        padding-left: 64px; /* أو padding-right للـ RTL */
     }
 
-    .menu {
+    .menu,
+    .menu:hover {
         position: fixed;
         top: 0;
-        left: 0; /* اجعليها right: 0 إذا كان اتجاه الصفحة RTL */
+        left: 0; /* أو right: 0 للـ RTL */
         height: 100dvh;
         width: 64px;
         padding: 10px 6px;
         z-index: 1000;
-        transition: width 0.25s ease, box-shadow 0.25s ease;
+        box-shadow: none;
     }
 
-    .menu:hover {
+    .menu.is-open,
+    .menu.is-open:hover {
         width: 220px;
         box-shadow: 4px 0 24px rgba(0, 0, 0, 0.45);
     }
