@@ -8,8 +8,10 @@
 body {
     background-color: rgb(64, 65, 72);
     display: flex;
+    width: 100%;
     min-height: 100dvh;
     align-items: stretch;
+    overflow-x: clip;
 }
 
 .menu {
@@ -19,14 +21,15 @@ body {
     top: 0;
     flex-shrink: 0;
     padding: 10px 8px;
-    overflow: hidden;
-    transition: .5s;
+    overflow-x: hidden;
+    overflow-y: auto;
+    transition: width 0.35s ease;
     align-self: stretch;
     min-height: 100dvh;
-    height: auto;
+    height: 100dvh;
     display: flex;
     flex-direction: column;
-    height: 100dvh;
+    z-index: 20;
 }
 
 .menu:hover {
@@ -53,7 +56,7 @@ ul li a {
     padding: 10px;
     white-space: nowrap;
     border-radius: 8px;
-    transition: .5s;
+    transition: background-color 0.3s ease;
 }
 
 a i,
@@ -73,10 +76,17 @@ td:hover,
 
 .log-out {
     position: sticky;
-    bottom: 10px;
+    bottom: 0;
     margin-top: auto;
+    padding-top: 6px;
     width: 100%;
     flex-shrink: 0;
+    background-color: rgb(108, 108, 117);
+    z-index: 5;
+}
+
+.log-out a {
+    background-color: rgb(108, 108, 117);
 }
 
 .log-out a:hover {
@@ -90,7 +100,7 @@ ul li a i {
 .img-box {
     width: 50px;
     height: 50px;
-    border-radius: 100%;
+    border-radius: 50%;
     overflow: hidden;
     border: 3px solid #ffffff;
     flex-shrink: 0;
@@ -105,7 +115,7 @@ ul li a i {
 .profile {
     display: flex;
     margin-left: 5px;
-    gap: 25px;
+    gap: 20px;
     align-items: center;
     padding-top: 10px;
     margin-bottom: 10px;
@@ -117,44 +127,50 @@ ul li a i {
     flex-shrink: 0;
 }
 
+/* يملأ كامل المساحة المتبقية بجانب القائمة في الحاسوب والآيباد */
 .content {
-    margin: 10px;
+    flex: 1 1 auto;
     width: 100%;
+    max-width: 100%;
     min-width: 0;
+    margin: 12px 16px;
 }
 
 .title-info {
     background-color: rgba(183, 186, 0, 0.852);
-    padding: 10px;
+    padding: 12px 16px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     border-radius: 8px;
-    margin: 10px 0;
+    margin: 10px 0 14px;
 }
 
 .data-info {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    overflow-x: visible;
-    padding-bottom: 0;
+    gap: 14px;
+    width: 100%;
+    margin-bottom: 14px;
 }
 
 .data-info .box {
     width: 100%;
     min-width: 0;
-    min-height: 115px;
-    padding: 14px;
+    min-height: 125px;
+    padding: 18px;
     background-color: rgb(29, 34, 35);
     border-radius: 8px;
     display: flex;
     align-items: center;
     justify-content: space-around;
+    gap: 12px;
+    transition: background-color 0.3s ease;
 }
 
 .data-info .box i {
-    font-size: 40px;
+    font-size: 42px;
+    flex-shrink: 0;
 }
 
 .data-info .box .data {
@@ -164,28 +180,51 @@ ul li a i {
 
 .data-info .box .data span {
     font-size: 30px;
+    display: block;
+    margin-top: 4px;
+}
+
+/* الجدول يملأ العرض بالكامل على الشاشات الكبيرة */
+.table-wrap,
+table {
+    width: 100%;
+    max-width: 100%;
 }
 
 table {
-    width: 100%;
     text-align: center;
-    border-spacing: 10px;
+    border-collapse: separate;
+    border-spacing: 0 10px;
 }
 
-td,
-th {
+th,
+td {
     background-color: rgb(29, 34, 35);
-    height: 40px;
-    border-radius: 8px;
+    padding: 12px 14px;
+    min-height: 44px;
+    transition: background-color 0.3s ease;
 }
 
 th {
     background-color: rgba(183, 186, 0, 0.852);
+    font-weight: 600;
+}
+
+th:first-child,
+td:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+th:last-child,
+td:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
 }
 
 .price,
 .count {
-    padding: 10px;
+    padding: 8px 12px;
     border-radius: 6px;
 }
 
@@ -199,7 +238,7 @@ th {
 
 .contener-u {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 15px;
     margin: 10px 0 25px 0;
 }
@@ -211,7 +250,7 @@ th {
     display: flex;
     align-items: center;
     gap: 15px;
-    transition: .3s;
+    transition: 0.3s;
     min-width: 0;
 }
 
@@ -243,7 +282,7 @@ th {
 
 .contener-chart {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 15px;
     margin: 10px 0 25px 0;
 }
@@ -252,7 +291,7 @@ th {
     background-color: rgb(29, 34, 35);
     padding: 18px;
     border-radius: 8px;
-    transition: .3s;
+    transition: 0.3s;
     min-width: 0;
 }
 
@@ -289,7 +328,7 @@ th {
     height: var(--val);
     background-color: rgba(183, 186, 0, 0.852);
     border-radius: 6px 6px 0 0;
-    transition: .3s;
+    transition: 0.3s;
 }
 
 .css-bar-item:hover .css-bar {
@@ -367,7 +406,7 @@ th {
     padding: 18px;
     border-radius: 8px;
     border-left: 4px solid rgba(183, 186, 0, 0.852);
-    transition: .3s;
+    transition: 0.3s;
     min-width: 0;
 }
 
@@ -402,7 +441,7 @@ th {
     padding: 18px;
     border-radius: 8px;
     text-align: center;
-    transition: .3s;
+    transition: 0.3s;
     min-width: 0;
 }
 
@@ -448,7 +487,7 @@ th {
     background-color: rgb(64, 65, 72);
     color: #ffffff;
     outline: none;
-    transition: .25s;
+    transition: 0.25s;
 }
 
 .input-group input:focus {
@@ -464,71 +503,32 @@ th {
     color: rgb(29, 34, 35);
     font-weight: bold;
     cursor: pointer;
-    transition: .3s;
+    transition: 0.3s;
 }
 
 .save-btn:hover {
     filter: brightness(1.12);
 }
 
+/* شاشات كبيرة جدًا (حاسوب): توزيع أوسع للكروت مع الحفاظ على ملء الفراغ */
+@media (min-width: 1200px) {
+    .data-info {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* شاشات الجوال والتابلت الصغير */
 @media (max-width: 768px) {
-    html,
-    body {
-        max-width: 100%;
-        overflow-x: clip;
-    }
-
-    body {
-        display: flex;
-        align-items: stretch;
-        min-height: 100dvh;
-    }
-
-    /* ضبط عرض وخلفية الشريط الجانبي وثباته */
     .menu {
-        position: sticky;
-        top: 0;
-        height: 100dvh;
-        min-height: 100dvh;
-        flex: none;
         width: 64px;
         padding: 10px 6px;
-        background-color: rgb(108, 108, 117);
-        overflow-x: hidden;
-        overflow-y: auto;
-        display: flex;
-        flex-direction: column;
-        z-index: 20;
     }
 
     .menu:hover {
         width: 220px;
     }
 
-    .menu ul {
-        display: flex;
-        flex-direction: column;
-        flex: 1 0 auto;
-        min-height: 100%;
-    }
-
-    /* تثبيت زر تسجيل الخروج بوضوح داخل الشريط */
-    .log-out {
-        position: sticky;
-        bottom: 0;
-        margin-top: auto;
-        padding-top: 6px;
-        background-color: rgb(108, 108, 117);
-        z-index: 5;
-    }
-
-    .log-out a {
-        background-color: rgb(108, 108, 117);
-    }
-
     .content {
-        flex: 1;
-        min-width: 0;
         margin: 8px;
     }
 
@@ -538,15 +538,11 @@ th {
     }
 
     .data-info {
-        display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
-        overflow-x: visible;
     }
 
     .data-info .box {
-        width: 100%;
-        min-width: 0;
         min-height: 110px;
         padding: 12px;
     }
@@ -564,34 +560,23 @@ th {
         gap: 16px;
     }
 
-    /* ملء الجدول للعرض الكامل داخل الكونتينر مع بقاء التمرير الأفقي عند الحاجة */
+    /* تمرير أفقي نظيف للجدول على الجوال فقط */
     table {
-        width: 100%;
-        max-width: 100%;
         display: block;
         overflow-x: auto;
-        border-spacing: 6px;
+        white-space: nowrap;
+        border-spacing: 0 8px;
     }
 
-    thead,
-    tbody,
-    tr {
-        display: table;
-        width: 100%;
-        table-layout: fixed;
-    }
-
-    td,
-    th {
-        padding: 0 10px;
-        min-width: 95px;
-        word-break: break-word;
+    th,
+    td {
+        padding: 10px 14px;
+        min-width: 110px;
     }
 }
 
 @media (max-width: 480px) {
     .menu {
-        flex: none;
         width: 56px;
         padding: 10px 4px;
     }
