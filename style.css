@@ -430,3 +430,79 @@ border-radius: 6px;
 .contener-fav {
     grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
 }
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .menu {
+        width: 58px;
+        padding: 10px 5px;
+    }
+
+    .menu:hover {
+        width: 210px;
+    }
+
+    .content {
+        margin: 8px;
+        min-width: 0;
+    }
+
+    .title-info {
+        padding: 9px 12px;
+        font-size: 15px;
+    }
+
+    .contener-u,
+    .contener-chart,
+    .contener-posts,
+    .contener-fav,
+    .settings-form {
+        grid-template-columns: 1fr;
+    }
+
+    .donut-wrap {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        border-spacing: 6px;
+    }
+
+    td, th {
+        padding: 0 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu {
+        width: 50px;
+    }
+
+    .img-box {
+        width: 38px;
+        height: 38px;
+    }
+
+    .data-info .box {
+        height: auto;
+        min-height: 110px;
+        flex-basis: 100%;
+        padding: 14px;
+    }
+
+    .client-c {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .c-photo {
+        width: 48px;
+        height: 48px;
+    }
+}
