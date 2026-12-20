@@ -418,4 +418,15 @@ border-radius: 6px;
     filter: brightness(1.12);
 }
 
-
+.contener-chart {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.contener-posts {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.contener-u {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+.contener-fav {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
